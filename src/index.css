@@ -1,0 +1,13 @@
+body {
+  background-color: #f5f6f8;
+  min-height: 100vh;
+}
+
+.card {
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.modal {
+  background-color: rgba(0, 0, 0, 0.5);
+}
